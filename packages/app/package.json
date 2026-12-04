@@ -1,4 +1,44 @@
 {
   "name": "@ophion/app",
-  "private": true
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "build:web": "expo export --platform web",
+    "build": "tsc --noEmit && expo export --platform all"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~57.0.19",
+    "@floating-ui/react-native": "^0.10.10",
+    "@ophion/highlight": "*",
+    "@react-native/normalize-colors": "^0.88.1",
+    "@reatom/core": "^1001.3.0",
+    "@reatom/react": "^1001.0.1",
+    "@ui-sdk/core": "0.1.0-beta.24",
+    "@ui-sdk/react": "0.1.0-beta.24",
+    "expo": "~57.0.34",
+    "expo-constants": "~57.0.25",
+    "expo-linking": "~57.0.14",
+    "expo-router": "~57.0.32",
+    "expo-status-bar": "~57.0.1",
+    "expo-system-ui": "~57.0.4",
+    "lucide-react-native": "^1.87.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-edge-to-edge": "^1.8.2",
+    "react-native-gesture-handler": "~2.32.0",
+    "react-native-nitro-modules": "^0.37.2",
+    "react-native-reanimated": "4.5.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "~4.26.0",
+    "react-native-svg": "15.15.4",
+    "react-native-unistyles": "^3.9.0",
+    "react-native-web": "~0.21.0",
+    "react-native-worklets": "0.10.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "typescript": "~5.9.2"
+  }
 }
