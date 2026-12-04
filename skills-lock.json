@@ -21,6 +21,11 @@
       "source": "ophion-app/skills",
       "sourceType": "github"
     },
+    "git-workflow": {
+      "computedHash": "11c6d6bb79a86d382a42b1af60bbeada93fccbd5d145dbc350438b15cfe421bc",
+      "source": "../skills",
+      "sourceType": "local"
+    },
     "js-conventions": {
       "commit": "b6ebe5d0914f8c8a683f4c42362a106471399982",
       "computedHash": "bd18d14ab42e32f172bf1d36c98bbb47691f5745761b0fda4a805b64300b8deb",
