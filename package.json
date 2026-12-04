@@ -1,0 +1,16 @@
+{
+  "name": "ophion",
+  "private": true,
+  "workspaces": [
+    "plugins",
+    "packages/*"
+  ],
+  "scripts": {
+    "skills:add": "skills add ../skills --skill '*' -a codex -a claude-code -y",
+    "skills:install": "skills install",
+    "skills:list": "skills list"
+  },
+  "devDependencies": {
+    "skills": "1.10.1"
+  }
+}

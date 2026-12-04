@@ -1,0 +1,4 @@
+# Upstream reference checkouts and their generated navigation indexes
+/.references/
+
+node_modules/

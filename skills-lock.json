@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "better-readme": {
+      "computedHash": "7cad4650a9a92b47758b5272a8449410f8360e2efaa7d67c23c87d2daeafb014",
+      "source": "../skills",
+      "sourceType": "local"
+    },
+    "data-structures": {
+      "computedHash": "3961fed7215a635912018f206f1b3b9307b3872affc83848c53c1232e6cbd776",
+      "source": "../skills",
+      "sourceType": "local"
+    },
+    "error-handling": {
+      "computedHash": "7da8c01347babf8e9fa564bd47597f59378cde2d9ad5ee6b69fec9cc3c82d519",
+      "source": "../skills",
+      "sourceType": "local"
+    },
+    "js-conventions": {
+      "computedHash": "bd18d14ab42e32f172bf1d36c98bbb47691f5745761b0fda4a805b64300b8deb",
+      "source": "../skills",
+      "sourceType": "local"
+    },
+    "js-data-structures": {
+      "computedHash": "18f418aac1c6d985c3b89ef3592acc9c618ddd5ea714f339f8b0bebf9941a42e",
+      "source": "../skills",
+      "sourceType": "local"
+    },
+    "js-gof": {
+      "computedHash": "05598506e0063716287faabc92d39b8dd8ec8cac872eab34431e0c3003836430",
+      "source": "../skills",
+      "sourceType": "local"
+    },
+    "metautil-data-structures": {
+      "computedHash": "0e34bf2d5fa47f2680ac57f896e109364df2043488fb396a5f2fec9271dfc527",
+      "source": "../skills",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}
