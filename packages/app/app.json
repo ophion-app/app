@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "ophion",
+    "slug": "ophion",
+    "version": "0.1.0",
+    "scheme": "ophion",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "root": "src/app"
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "bundleIdentifier": "app.ophion.mobile"
+    },
+    "android": {
+      "package": "app.ophion.mobile"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}

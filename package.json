@@ -6,8 +6,13 @@
     "packages/*"
   ],
   "scripts": {
-    "skills:add": "skills add ../skills --skill '*' -a codex -a claude-code -y",
+    "start": "npm start --workspace @ophion/app",
+    "desktop": "npm run build:web --workspace @ophion/app && npm start --workspace @ophion/desktop",
+    "build": "npm run build --workspace @ophion/app",
+    "skills:add": "skills add ophion-app/skills --skill '*' -a codex -a claude-code -y",
     "skills:install": "skills install",
+    "skills:update": "skills update -p -y --discover",
+    "skills:check": "skills check",
     "skills:list": "skills list"
   },
   "devDependencies": {

@@ -1,4 +1,11 @@
 {
   "name": "@ophion/desktop",
-  "private": true
+  "private": true,
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^44.12.1"
+  }
 }

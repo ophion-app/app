@@ -1,39 +1,68 @@
 {
   "skills": {
     "better-readme": {
+      "commit": "b6ebe5d0914f8c8a683f4c42362a106471399982",
       "computedHash": "7cad4650a9a92b47758b5272a8449410f8360e2efaa7d67c23c87d2daeafb014",
-      "source": "../skills",
-      "sourceType": "local"
+      "skillPath": "better-readme/SKILL.md",
+      "source": "ophion-app/skills",
+      "sourceType": "github"
     },
     "data-structures": {
+      "commit": "b6ebe5d0914f8c8a683f4c42362a106471399982",
       "computedHash": "3961fed7215a635912018f206f1b3b9307b3872affc83848c53c1232e6cbd776",
-      "source": "../skills",
-      "sourceType": "local"
+      "skillPath": "data-structures/SKILL.md",
+      "source": "ophion-app/skills",
+      "sourceType": "github"
     },
     "error-handling": {
+      "commit": "b6ebe5d0914f8c8a683f4c42362a106471399982",
       "computedHash": "7da8c01347babf8e9fa564bd47597f59378cde2d9ad5ee6b69fec9cc3c82d519",
-      "source": "../skills",
-      "sourceType": "local"
+      "skillPath": "error-handling/SKILL.md",
+      "source": "ophion-app/skills",
+      "sourceType": "github"
     },
     "js-conventions": {
+      "commit": "b6ebe5d0914f8c8a683f4c42362a106471399982",
       "computedHash": "bd18d14ab42e32f172bf1d36c98bbb47691f5745761b0fda4a805b64300b8deb",
-      "source": "../skills",
-      "sourceType": "local"
+      "skillPath": "js-conventions/SKILL.md",
+      "source": "ophion-app/skills",
+      "sourceType": "github"
     },
     "js-data-structures": {
+      "commit": "b6ebe5d0914f8c8a683f4c42362a106471399982",
       "computedHash": "18f418aac1c6d985c3b89ef3592acc9c618ddd5ea714f339f8b0bebf9941a42e",
-      "source": "../skills",
-      "sourceType": "local"
+      "skillPath": "js-data-structures/SKILL.md",
+      "source": "ophion-app/skills",
+      "sourceType": "github"
     },
     "js-gof": {
+      "commit": "b6ebe5d0914f8c8a683f4c42362a106471399982",
       "computedHash": "05598506e0063716287faabc92d39b8dd8ec8cac872eab34431e0c3003836430",
-      "source": "../skills",
-      "sourceType": "local"
+      "skillPath": "js-gof/SKILL.md",
+      "source": "ophion-app/skills",
+      "sourceType": "github"
     },
     "metautil-data-structures": {
+      "commit": "b6ebe5d0914f8c8a683f4c42362a106471399982",
       "computedHash": "0e34bf2d5fa47f2680ac57f896e109364df2043488fb396a5f2fec9271dfc527",
-      "source": "../skills",
-      "sourceType": "local"
+      "skillPath": "metautil-data-structures/SKILL.md",
+      "source": "ophion-app/skills",
+      "sourceType": "github"
+    },
+    "reatom-reatom": {
+      "commit": "1383ce4aa8fbfde5f3eecc641e00d6a7145c78b9",
+      "computedHash": "ae3c845df6bc613f40e9a0bf46c8a4aafca5ec6caf63099590dbb94b7b1bc3fd",
+      "skillName": "reatom",
+      "skillPath": "skills/reatom/SKILL.md",
+      "source": "reatom/reatom",
+      "sourceType": "github"
+    },
+    "ui-sdk": {
+      "commit": "297061b8a9c64d8fb01641999196f936fcbf3da8",
+      "computedHash": "1528778f4a86bf0550a44ccb18d69b2ecbbaef0f6ca528e5a23bbd77f2a7c87e",
+      "skillPath": "packages/core/skills/ui-sdk/SKILL.md",
+      "source": "vercel-labs/ui",
+      "sourceType": "github"
     }
   },
   "version": 2
