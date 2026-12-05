@@ -1,10 +1,10 @@
 # Styling with Unistyles
 
-The app uses [Unistyles v3](https://www.unistyl.es/). There is no Tailwind, NativeWind, styled-components, Tamagui or gluestack. Screens, layout, typography, and the primitives in `src/components/ui` are React Native views styled through Unistyles. The only exception is the practice panel, which is a `'use dom'` web surface with its own CSS (see [AGENTS.md](../AGENTS.md)).
+The app uses [Unistyles v3](https://www.unistyl.es/). Screens, layout, typography, and shared primitives are React Native views styled through Unistyles.
 
 ## Configure once
 
-`src/styles/unistyles.ts` registers the two themes and the `xs`–`xl` breakpoints, with adaptive themes on. It is imported before Expo Router starts in `index.ts`. Changing a breakpoint or theme name there updates every screen.
+`src/app/styles/unistyles.ts` registers the two themes and the `xs`–`xl` breakpoints, with adaptive themes on. It is imported before Expo Router starts in `index.ts`. Changing a breakpoint or theme name there updates every screen.
 
 ## Style in one way
 
@@ -28,16 +28,6 @@ const styles = StyleSheet.create((theme) => ({
 <View style={[styles.row, styles.rowBorder]} />;
 ```
 
-## Dynamic geometry
-
-For measured or high-churn values (drag transforms, pointer position, measured heights), keep the ordinary styles on the component and wrap only the dynamic object with `inlineUnistylesStyle` from `src/styles/unistyles-inline-style`:
-
-```tsx
-<View style={[styles.thumb, inlineUnistylesStyle({ height, transform: [{ translateY }] })]} />;
-```
-
-On web the helper marks the object so Unistyles leaves it in React Native's inline style path instead of generating a CSS rule per value. On native it is a no-op. Use it for geometry, not for ordinary themed values.
-
 ## Third-party props
 
 Unistyles tracks the `style` prop of React Native components. Theme-dependent props on other components (`color` on an icon, `placeholderTextColor`, navigator options, sheet backgrounds) are React props, not styles. Wrap the leaf:
@@ -54,10 +44,10 @@ That re-renders only the wrapped icon. Importing a concrete theme (`lightTheme`,
 
 ## Tokens
 
-`src/styles/theme.ts` builds both themes from a neutral palette (`zinc`, `gray`), an accent palette (`blue`, `green`, `red`, `violet`, `amber`), spacing, typography, radii, icon sizes, and a content width. Hover, selected, and pressed surface colors come from `derive-colors.ts` instead of being hand-picked per component. Code highlighting colors come from the `@ophion/highlight` workspace package.
+`src/shared/theme` builds both themes from a neutral palette, an accent palette, spacing, typography, radii, icon sizes, and a content width. Hover, selected, and pressed surface colors come from `derive-colors.ts` instead of being hand-picked per component.
 
 Add a token to the `Theme` type and both palettes, then use it through `theme.<group>.<token>`. Do not read raw hex values in components.
 
 ## Primitives
 
-`src/components/ui` holds the shared primitives: buttons, checkboxes, alerts, floating surfaces, dropdown menus, context menus, and the combobox. They use the headless libraries in the package manifest (Floating UI placement, Gesture Handler long-press) and Lucide icons. Prefer extending a primitive over styling a new `Pressable` in a screen.
+`src/shared/ui` exposes the dropdown menu, which uses Floating UI for placement and Lucide for icons.

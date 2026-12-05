@@ -1,0 +1,79 @@
+@keyframes ophion-page-enter {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ophion-practice {
+  & .course-view { animation: ophion-page-enter 180ms ease-out; }
+  & .course-route { opacity: 1; transition: opacity 140ms ease-out; }
+  & .course-route[data-leaving] { opacity: 0; }
+
+  & :is(.course-catalog, .course-overview) {
+    display: grid;
+    gap: 16px;
+    align-items: start;
+    padding: 20px;
+    border-radius: var(--ss-radius-lg);
+    background: var(--ss-surface);
+    box-shadow: inset 0 0 0 1px var(--ss-line);
+  }
+
+  & .course-catalog {
+    grid-template-columns: auto minmax(0, 1fr);
+    min-height: 228px;
+    align-content: center;
+  }
+  & .course-catalog .course-actions { grid-column: 1 / -1; }
+  & .course-intro { display: grid; gap: 2px; }
+  & .course-name { font-size: 20px; line-height: 24px; font-weight: 650; }
+
+  & .course-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--ss-radius-md);
+    background: var(--ss-chrome);
+    color: var(--ss-accent);
+  }
+
+  & .course-progress {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--ss-line);
+  }
+
+  & .course-topics { display: grid; gap: 4px; }
+  & .course-topic { --ss-row-title: 14px; --ss-row-subtitle: 13px; }
+  & .course-topic[data-selected] { background: var(--ss-chrome); }
+  & .course-index { font: 13px/18px var(--ss-mono); color: var(--ss-text); }
+  & .course-actions { display: flex; }
+
+  & .practice-material-hint {
+    margin: 0;
+    padding: 12px;
+    border-radius: var(--ss-radius-md);
+    background: var(--ss-chrome);
+    color: var(--ss-text);
+  }
+
+  & .practice-check[data-queued] { background: #e3f2e8; color: #14532d; }
+  & .practice-reading { display: grid; gap: 12px; }
+  & .practice-article { display: grid; gap: 12px; }
+
+  & [data-layout='compact'] {
+    & :is(.course-catalog, .course-overview) { padding: 16px; }
+    & .course-catalog { grid-template-columns: 1fr; min-height: 300px; }
+    & .course-actions { display: grid; }
+    & .course-actions .ss-button { --ss-button-height: 44px; }
+    & .course-topic { --ss-row-title: 13px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    & .course-view { animation: none; }
+  }
+}

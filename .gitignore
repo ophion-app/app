@@ -5,6 +5,7 @@
 # Restore with `npm run skills:install`, update with `npm run skills:update`.
 /.agents/skills/*
 !/.agents/skills/references-graph/
+!/.agents/skills/paseo-design-system/
 
 node_modules/
 .expo/

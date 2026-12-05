@@ -3,9 +3,11 @@
   "private": true,
   "main": "src/main.cjs",
   "scripts": {
+    "lint": "eslint .",
     "start": "electron ."
   },
   "devDependencies": {
+    "@ophion/eslint-config": "*",
     "electron": "^44.12.1"
   }
 }
