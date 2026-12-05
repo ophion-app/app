@@ -2,22 +2,20 @@
 
 ## Styling
 
-- Use Unistyles v3 only: `StyleSheet.create((theme) => ...)` with tokens from `src/styles/theme.ts`. No Tailwind, styled-components, Tamagui, or inline theme colors.
-- Never call `useUnistyles()`, never materialize or cache styles at module scope, and never register one Unistyles style inside another. Use `withUnistyles(Leaf, (theme) => ...)` for third-party props such as icon colors, and `inlineUnistylesStyle` for measured or high-churn geometry.
+- Use Unistyles v3 only: `StyleSheet.create((theme) => ...)` with tokens from `src/shared/theme`. No Tailwind, styled-components, Tamagui, or inline theme colors.
+- Never call `useUnistyles()`, materialize or cache styles at module scope, or register one Unistyles style inside another. Use `withUnistyles(Leaf, (theme) => ...)` for third-party props such as icon colors.
 - Read [docs/unistyles.md](docs/unistyles.md) before adding a screen or primitive.
+- Use the [Paseo design-system skill](.agents/skills/paseo-design-system/SKILL.md) before adding or restyling UI. Start with the [reference index](docs/paseo/README.md); reuse Paseo components and behavior with ophion's own theme.
 
 ## Structure
 
-- Routes live in `app/` and use Expo Router. Desktop loads the same web export from `packages/app/dist`.
-- Screen state lives in Reatom models under `src/view-models/`; React screens subscribe with `reatomComponent`. Keep async data resources in `src/api/`, not in components. Use the `reatom-reatom` skill for Reatom changes.
-- Shared primitives live in `src/components/ui`. Extend one instead of restyling a raw `Pressable`.
+- Expo Router reads `src/app/routes/`; route files import pages through each slice's `index.ts`. App-wide initialization lives in `src/app/`. Desktop loads the same web export from `packages/app/dist`.
+- Put page UI, Reatom models, and page-specific backend requests in `src/pages/<slice>/{ui,model,api}` as needed. Use the `reatom-reatom` skill for Reatom changes.
+- Shared primitives and theme infrastructure live in `src/shared/` and expose public entry points. Pages do not import other pages.
 
-## UI SDK practice surface
+## End-to-end tests
 
-- Before using UI SDK, follow the `ui-sdk` skill if installed and read `node_modules/@ui-sdk/react/docs/llms.txt` from this repository root. Restore installed skills with `npm run skills:install`.
-- For an existing component, read its page under `node_modules/@ui-sdk/react/docs/components/`. To build a new component, also search `node_modules/@ui-sdk/react/docs/core.md` by heading and read `node_modules/@ui-sdk/react/docs/rendering.md`.
-- UI SDK controls and CSS are allowed only inside a `'use dom'` module such as `src/components/practice-surface.tsx`. That surface renders directly in Electron and inside a local WebView on iOS and Android. Do not mix it into React Native screens, and do not put React Native views inside it.
-- The DOM entry imports `@ui-sdk/core/web.css` once. There is no Tailwind setup.
+- Write Playwright E2E tests using the [Page Object Model](docs/testing.md#page-object-model). Keep locators and reusable UI actions in page objects; keep scenarios and outcome assertions in specs.
 
 ## Checks
 

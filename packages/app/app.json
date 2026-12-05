@@ -13,7 +13,7 @@
       [
         "expo-router",
         {
-          "root": "src/app"
+          "root": "src/app/routes"
         }
       ],
       "expo-status-bar"

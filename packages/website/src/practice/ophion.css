@@ -1,0 +1,28 @@
+.ophion-practice .ss-stage {
+  --ss-canvas: #fff;
+  --ss-surface: #fafafa;
+  --ss-chrome: #f4f4f5;
+  --ss-raised: #fff;
+  --ss-line: #e4e4e7;
+  --ss-ink-1: #f4f4f5;
+  --ss-ink-2: #e4e4e7;
+  --ss-text-strong: #18181b;
+  --ss-text: #52525b;
+  --ss-text-faint: #52525b;
+  --ss-accent: #1d4ed8;
+  --ss-accent-2: #1e40af;
+  --ss-success: #15803d;
+  --ss-font: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ss-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --ss-radius-sm: 6px;
+  --ss-radius-md: 8px;
+  --ss-radius-lg: 12px;
+  --ss-shadow-card: none;
+  --ophion-selected: color-mix(in srgb, #fafafa, #18181b 8%);
+  --ophion-hover: color-mix(in srgb, #fafafa, #18181b 4%);
+
+  overflow: hidden;
+  background: var(--ss-canvas);
+  color: var(--ss-text-strong);
+  border-radius: 0;
+}

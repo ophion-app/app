@@ -1,4 +1,27 @@
 {
   "name": "@ophion/server",
-  "private": true
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./learning-host": "./src/learning-host.ts"
+  },
+  "engines": {
+    "node": "^24.0.0"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test src/*.test.mjs"
+  },
+  "dependencies": {
+    "@ophion/learning": "*",
+    "@ophion/protocol": "*",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@ophion/client": "*",
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.18.2",
+    "typescript": "~5.9.2"
+  }
 }
