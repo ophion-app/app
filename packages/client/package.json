@@ -1,4 +1,25 @@
 {
   "name": "@ophion/client",
-  "private": true
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "imports": {
+    "#pairing-transport": {
+      "react-native": "./src/transport.native.ts",
+      "browser": "./src/transport.standard.ts",
+      "node": "./src/transport.standard.ts",
+      "default": "./src/transport.unsupported.ts"
+    }
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test src/*.test.mjs"
+  },
+  "dependencies": {
+    "@ophion/protocol": "*"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "ws": "^8.23.1"
+  }
 }

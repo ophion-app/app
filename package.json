@@ -9,6 +9,8 @@
     "start": "npm start --workspace @ophion/app",
     "desktop": "npm run build:web --workspace @ophion/app && npm start --workspace @ophion/desktop",
     "build": "npm run build --workspace @ophion/app",
+    "lint": "npm run lint --workspaces --if-present",
+    "test:course": "node --test packages/learning/src/test-course.test.mjs && node --test --test-name-pattern '^(reopens an immutable offline submission and retries a lost ACK without duplicate credit|completes only with exact host credit and opens the next-day review|test-course@1 grades exact choices and syncs one credit to a second SDK)$' packages/app/src/shared/study-sync/study-sync.test.mjs packages/server/src/learning-host.test.mjs",
     "skills:add": "skills add ophion-app/skills --skill '*' -a codex -a claude-code -y",
     "skills:install": "skills install",
     "skills:update": "skills update -p -y --discover",
@@ -16,6 +18,7 @@
     "skills:list": "skills list"
   },
   "devDependencies": {
+    "eslint": "^9.39.5",
     "skills": "1.10.1"
   }
 }
